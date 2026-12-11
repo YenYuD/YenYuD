@@ -20,7 +20,7 @@
 
 ### 🚀 My Journey
 
-- 2+ years of React & TypeScript experience
+- 3+ years of React & TypeScript experience
 - Recently exploring **Strapi** for content management
 - Learning how to deploy apps with **cost-effective solutions**
 
